@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <div class="navBar flex justify-content align-center">
+        <div class="Left_navBar flex">
+            <img src="assets/SpotifyLogo.svg" alt="">
+            <div class="Home_bar flex">
+                <button class="Home_button btn_color">
+                    <img src="assets/HomeLogo.svg" alt="">
+                </button>
+                <form class="Search_form">
+                    <button class="Search_song btn_color flex align-center">
+                        <div class="Search_input flex">
+                            <img src="assets/SearchLogo.svg" alt="">
+                            <input type="What do you want to play?" placeholder="What do you want to play?" required>
+                        </div>
+                        <div class="RadioLogo flex">
+                            <div class="gray_devider"></div>
+                            <img src="assets/RadioLogo.svg" alt="">
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="Right_navBar flex align-center">
+            <ul class="nav_lists flex">
+                <li>Premium</li>
+                <li>Support</li>
+                <li>Download</li>
+            </ul>
+            <div class="white_devider"></div>
+            <ul class="nav_lists_2 flex align-center">
+                <li><img src="assets/InstallLogo.svg" alt=""> Install App</li>
+                <li>Sing up</li>
+                <li><button class="Log_in">Log in</button></li>
+            </ul>
+        </div>
+    </div>
+
+
+
+    <div class="container flex">
+        <div class="left_pannel border flex">
+            <header>
+                <div class="listHead">
+                    <h4><img src="assets/leftPannelClose.svg" alt=""> Your Library </h4>
+                    <button><img src="assets/Plus.svg" alt=""></button>
+                </div>
+
+
+                <div class="songList pointer">
+                    <ul>
+
+                        <!-- <li data-url="Abar Phire Ele">
+                            <img  src="assets/img1.png" alt="" height="60">
+                            <div class="info">
+                                <h3>Abar Phire Ele</h3>
+                                <a class="artists" href=""><span>Arijit Singh</span>,<span> Anupam Roy</span></a>
+                            </div>
+                            <button><img class="invert" src="assets/playButton.svg" alt=""></button>
+                        </li> -->
+
+                    </ul>
+                </div>
+
+            </header>
+            <footer>
+                <div class="Left_footer flex align-center">
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/" data-encore-id="textLink" id="">
+                            <span data-encore-id="type">Legal</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/" data-encore-id="textLink" id="">
+                            <span data-encore-id="type">Safety&PrivacyCenter</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/" data-encore-id="textLink" id="">
+                            <span data-encore-id="type">PrivacyPolicy</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/" data-encore-id="textLink" id="">
+                            <span data-encore-id="type">Cookies</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3" data-encore-id="textLink"
+                            id="">
+                            <span data-encore-id="type">AboutAds</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/accessibility/" data-encore-id="textLink" id="">
+                            <span data-encore-id="type">Accessibility</span>
+                        </a>
+                    </div>
+                </div>
+                <div>Cookies</div>
+                <button><img src="assets/LanguageLogo.svg" alt=""> English</button>
+            </footer>
+
+        </div>
+
+
+
+        <div class="small_left_pannel border flex">
+            <header>
+
+                <div class="smallListHead flex column align-center">
+                    <div>
+                        <img class="Library" src="assets/LibraryLogo.svg" alt="" height="24">
+                        <img class="Pannel" src="assets/leftPannelOpen.svg" alt="" height="24">
+                    </div>
+                    <button><img src="assets/Plus.svg" alt=""></button>
+                </div>
+
+
+
+                <div class="smallSongList pointer">
+                    <ul>
+
+                        <li data-url="Abar Phire Ele">
+                            <img src="assets/img1.png" alt="" height="50">
+                            <button><img class="invert" src="assets/playButton.svg" alt=""></button>
+                        </li>
+
+
+                    </ul>
+                </div>
+
+            </header>
+        </div>
+
+
+
+
+
+
+        <div class="right_pannel border">
+            <section class="rowSection">
+                <div class="heading flex justify-content">
+                    <h2>Spotify Playlists</h2>
+                    <p>Show all</p>
+                </div>
+                <div class="cards flex">
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img1.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Abar Phire Ele</h3>
+                        </a>
+                        <a class="artists" href=""><span>Arijit Singh,</span> <span>Anupam Roy</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img2.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Abhi Na Jao (Reprise)</h3>
+                        </a>
+                        <a class="artists" href=""><span>Anuv Jain,</span> <span>Yashika Sikka</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img3.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Boba Tunnel</h3>
+                        </a>
+                        <a class="artists" href=""><span>Anupam Roy</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img4.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Dil Ka Kya(From "Metro ... In Dino")</h3>
+                        </a>
+                        <a class="artists" href=""><span>Protam,</span> <span>Raghav Chaitanya,</span> <span>Anurag
+                                Sharma</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img5.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Mann Yea Mera(From "Metro ... In Dino")</h3>
+                        </a>
+                        <a class="artists" href=""><span>Protam,</span> <span>Vishal Mishra,</span> <span>Neelesh
+                                Misra</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img6.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Mausam</h3>
+                        </a>
+                        <a class="artists" href=""><span>Protam,</span> <span>Arijit Singh,</span>
+                            <span>Qaisar-UI-Jafri,</span> <span>Sandeep Shrivastava</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img7.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Ogochhalo Mon</h3>
+                        </a>
+                        <a class="artists" href=""><span>Taal patar Shepai</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img8.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Tere Aas Paas Din Saara - From "Gutar Gu Season 3", Reprised</h3>
+                        </a>
+                        <a class="artists" href=""><span>Gaurav Chatterji,</span> <span>Aasa Singh,</span> <span>Hansika
+                                Pareek,</span> <span>Pratik Gangavane,</span> <span>Hrishi Giridhar</span></a>
+                    </div>
+                    <div class="card pointer">
+                        <div class="image">
+                            <img src="assets/img9.png" alt="">
+                            <button><img src="assets/playButton.svg" alt=""></button>
+                        </div>
+                        <a href="">
+                            <h3>Tomake Chuye Dilam- Male Version</h3>
+                        </a>
+                        <a class="artists" href=""><span>Arijit Singh</span></a>
+                    </div>
+                </div>
+            </section>
+
+
+            <div class="playContainer">
+
+                <div class="playBar">
+                    <div class="songInfo">Abar Phire Ele</div>
+                    <div class="playButtons">
+                        <button><img id="shuffleBtn" src="assets/shuffleBtn.svg" alt=""></button>
+                        <button><img id="previousPlayBtn" src="assets/previousPlayBtn.svg" alt=""></button>
+                        <button><img id="playButton" src="assets/playButton.svg" alt=""></button>
+                        <button><img id="nextPlayBtn" src="assets/nextPlayBtn.svg" alt=""></button>
+                        <button><img id="repeatBth" src="assets/repeatBth.svg" alt=""></button>
+                    </div>
+                    <div class="seekBar">
+                        <div class="songTime">0:00</div>
+                        <input type="range" min="0" max="100" value="0" class="slider" id="myRange">
+                        <div class="songDuration">3:24</div>
+                    </div>
+
+                    <div class="extraOptions flex align-center">
+                        <button><img src="assets/lyricsLogo.svg" alt="" width="25"></button>
+                        <button><img src="assets/queueLogo.svg" alt="" width="25"></button>
+                        <button><img src="assets/devicesLogo.svg" alt="" width="25"></button>
+                        <div class="volumeControl">
+                            <button><img src="assets/volumeLogo.svg" alt="" width="25"></button>
+                            <input type="range" min="0" max="100" value="100" class="volumeSlider" id="volumeRange">
+                        </div>
+                        <button><img src="assets/miniplayerLogo.svg" alt="" width="25"></button>
+                        <button><img src="assets/fullscreenLogo.svg" alt="" width="25"></button>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+    <script src="togglePanels.js"></script>
+</body>
+
+</html>

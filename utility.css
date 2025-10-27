@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    outline: none;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    transition: all 0.3s ease;
+    scrollbar-width: none;
+}
+
+.border{
+    margin: 2px;
+    border-radius: 8px;
+}
+
+.gray_devider{
+    background: gray;
+    height: 25px;
+    width: 1px;
+}
+
+.white_devider{
+    background: #fff;
+    height: 25px;
+    margin: 16px;
+    width: 1px;
+}
+
+.flex{
+    display: flex;
+}
+
+.column{
+    flex-direction: column;
+}
+
+.justify-content{
+    justify-content: space-between;
+}
+
+.align-center{
+    align-items: center;
+}
+
+.btn_color{
+    background-color: #1f1f1f;
+}
+
+.pointer{
+    cursor: pointer;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+
+.none {
+    display: none;
+}
